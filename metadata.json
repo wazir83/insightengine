@@ -1,0 +1,6 @@
+{
+  "name": "InsightEngine",
+  "description": "Autonomous Content-to-Action agent system for technical intelligence and orchestration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
